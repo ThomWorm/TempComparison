@@ -1,0 +1,14 @@
+[project]
+name = "comparison"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dask>=2025.7.0",
+    "ipykernel>=6.30.0",
+    "matplotlib>=3.10.3",
+    "netcdf4>=1.7.2",
+    "pandas>=2.3.1",
+    "xarray>=2025.7.1",
+]
